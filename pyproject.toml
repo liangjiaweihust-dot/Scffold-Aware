@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "scaffold-aware-fishing"
+version = "0.2.0"
+description = "Scaffold_aware_fishing — Murcko assignment + DrugCLIP target spectrum"
+readme = "README.md"
+requires-python = ">=3.9"
+
+[project.optional-dependencies]
+chemberta = ["torch>=1.12", "transformers>=4.30"]
+dev = ["pytest>=7.0"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+filterwarnings = ["ignore::DeprecationWarning"]

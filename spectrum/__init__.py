@@ -1,0 +1,1 @@
+"""Cluster target spectrum aggregation."""

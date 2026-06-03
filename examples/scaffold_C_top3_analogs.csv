@@ -1,0 +1,4 @@
+compound_id,smiles,scaffold_id
+HY-W011209,OC[C@@H]1[C@@H](O)[C@@H](O)[C@H](N2C(N=CN=C3NC/C=C(C)\C)=C3N=C2)O1,Scaffold_C
+HY-B0069,O[C@H]1[C@H](O)[C@H](N2C(N=C(F)N=C3N)=C3N=C2)O[C@@H]1CO,Scaffold_C
+HY-A0005,O[C@H]1[C@H](F)[C@H](N(C=N2)C3=C2C(N)=NC(Cl)=N3)O[C@@H]1CO,Scaffold_C

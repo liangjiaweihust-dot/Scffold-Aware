@@ -1,0 +1,15 @@
+# DrugCLIP dependencies (same as Uni-Mol + RDKit 2022.9.5)
+# Install PyTorch with CUDA first: https://pytorch.org/get-started/locally/
+# RDKit: use conda: conda install -c conda-forge rdkit=2022.09.5
+
+numpy
+lmdb
+tqdm
+pandas
+scikit-learn
+selfies
+scipy
+tensorboardX
+tokenizers>=0.15.0,<0.19
+ml_collections
+ipython

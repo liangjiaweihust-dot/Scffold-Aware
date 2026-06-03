@@ -1,0 +1,32 @@
+# W011209 + B0069 + A0005 only (matches compound_target_heatmap trio)
+scaffold_id: Scaffold_C
+out_dir: scaffold_aware_fishing/outputs/scaffold_C_top3
+top_k: 100
+
+# DrugCLIP paths: auto from vendor/drugclip/ (bundled)
+
+morgan_radius: 2
+morgan_bits: 2048
+chemberta_model: DeepChem/ChemBERTa-77M-MLM
+gneprop_root: /data/soft/gneprop
+gneprop_conda_env: gneprop
+
+cluster_method: auto
+cut_method: silhouette
+linkage: average
+
+cts:
+  alpha: 0.4
+  beta: 0.3
+  gamma: 0.2
+  delta: 0.1
+
+tps:
+  w_coverage: 0.35
+  w_best_cts: 0.25
+  w_mean_cts: 0.20
+  w_rank_stability: 0.10
+  w_promiscuity_penalty: 0.10
+
+skip_if_cached: true
+pca_background_csv: scaffold_aware_fishing/examples/scaffold_C_analogs.csv

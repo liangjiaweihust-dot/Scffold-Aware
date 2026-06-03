@@ -1,0 +1,29 @@
+scaffold_id: demo
+out_dir: outputs/demo_run
+top_k: 100
+
+# DrugCLIP: bundled under vendor/drugclip/ — no path edits needed after install.sh
+# Optional overrides:
+# python_bin: /path/to/envs/drugclip/bin/python
+
+# Clustering
+cluster_method: auto
+cut_method: silhouette
+linkage: average
+
+# CTS weights
+cts:
+  alpha: 0.4
+  beta: 0.3
+  gamma: 0.2
+  delta: 0.1
+
+# TPS weights
+tps:
+  w_coverage: 0.35
+  w_best_cts: 0.25
+  w_mean_cts: 0.20
+  w_rank_stability: 0.10
+  w_promiscuity_penalty: 0.10
+
+skip_if_cached: true

@@ -1,0 +1,14 @@
+compound_id,smiles
+BEN-001,CC(=O)Oc1ccccc1C(=O)O
+BEN-002,CC(=O)Oc1ccccc1C(=O)OC
+BEN-003,CC(=O)Oc1ccccc1C(=O)N
+BEN-004,c1ccc(cc1)CN
+BEN-005,c1ccc(cc1)CCN
+PYR-001,c1ccncc1
+PYR-002,Cc1ccncc1
+PYR-003,c1ccnc(c1)O
+PYR-004,c1ccnc(c1)F
+ALK-001,CCO
+ALK-002,CCCO
+BAD-001,invalid_smiles_xyz
+SALT-001,CC(=O)Oc1ccccc1C(=O)O.Cl
